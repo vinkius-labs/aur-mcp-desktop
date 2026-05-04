@@ -1,0 +1,17 @@
+pkgbase = mcp-desktop-bin
+	pkgdesc = Desktop app to discover, install, and manage 3,400+ MCP servers for AI agents
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/vinkius-labs/mcp-desktop
+	arch = x86_64
+	license = Apache-2.0
+	depends = webkit2gtk
+	depends = gtk3
+	depends = libappindicator-gtk3
+	provides = mcp-desktop
+	conflicts = mcp-desktop
+	options = !strip
+	source = mcp-desktop-bin-0.1.0.AppImage::https://github.com/vinkius-labs/mcp-desktop/releases/download/v0.1.0/Vinkius.Desktop_0.1.0_amd64.AppImage
+	sha256sums = 5c931272f055ed5439fd5032ef70007e9108b0eb80622a8d66c7097c0d7cd8b1
+
+pkgname = mcp-desktop-bin
